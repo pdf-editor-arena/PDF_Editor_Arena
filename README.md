@@ -7,6 +7,9 @@ file automatically.
 It grades the **saved file**, not the editor's screen. So the grading is the same whether a
 script did the task or a person clicked through a desktop editor.
 
+It's inspired by [PDF Arena](https://pdf-arena.com/en/), which compares PDF viewers'
+rendering engines. This is a separate project, not part of PDF Arena or endorsed by it.
+
 Nothing is built yet. The plan is in [docs/PLAN.md](docs/PLAN.md).
 
 ## Rules it keeps
@@ -24,3 +27,9 @@ Nothing is built yet. The plan is in [docs/PLAN.md](docs/PLAN.md).
   else's.
 - **"Can't do it" is not "did it wrong".** An editor without a feature gets N/A for that test,
   shown apart from failures.
+
+## License
+
+[MIT](LICENSE), maintained by the PDF Editor Arena contributors. Each adapter is a separate
+program and keeps its own license; tools the graders run (such as MuPDF, Poppler, qpdf and
+veraPDF) keep theirs.
